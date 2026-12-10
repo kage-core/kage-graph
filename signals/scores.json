@@ -1,12 +1,7 @@
 {
-  "generated": "2026-12-09",
+  "generated": "2026-12-10",
   "scores": {
-    "frontend/nextjs-hydration-mismatch": {
-      "score": 50,
-      "uses": 0,
-      "fresh": true
-    },
-    "storage/s3-presigned-url-content-type": {
+    "auth/jwt-expiry-short-lived-access": {
       "score": 50,
       "uses": 0,
       "fresh": true
@@ -16,17 +11,12 @@
       "uses": 0,
       "fresh": true
     },
-    "deployment/docker-env-not-in-image": {
-      "score": 50,
-      "uses": 0,
-      "fresh": true
-    },
-    "api-design/webhook-idempotency-key": {
-      "score": 50,
-      "uses": 0,
-      "fresh": true
-    },
     "payments/stripe-webhook-signature-raw-body": {
+      "score": 50,
+      "uses": 0,
+      "fresh": true
+    },
+    "tooling/shell-env-var-inline-script": {
       "score": 50,
       "uses": 0,
       "fresh": true
@@ -41,12 +31,17 @@
       "uses": 0,
       "fresh": true
     },
-    "tooling/shell-env-var-inline-script": {
+    "storage/s3-presigned-url-content-type": {
       "score": 50,
       "uses": 0,
       "fresh": true
     },
-    "auth/jwt-expiry-short-lived-access": {
+    "frontend/nextjs-hydration-mismatch": {
+      "score": 50,
+      "uses": 0,
+      "fresh": true
+    },
+    "api-design/webhook-idempotency-key": {
       "score": 50,
       "uses": 0,
       "fresh": true
@@ -57,6 +52,11 @@
       "fresh": false
     },
     "testing/vitest-mock-module-hoisting": {
+      "score": 50,
+      "uses": 0,
+      "fresh": true
+    },
+    "deployment/docker-env-not-in-image": {
       "score": 50,
       "uses": 0,
       "fresh": true
