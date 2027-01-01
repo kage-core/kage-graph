@@ -287,10 +287,10 @@
   },
   "hot_nodes": [
     "ai-agents/claude-code-hooks-bypass-permissions",
-    "auth/jwt-expiry-short-lived-access",
     "database/prisma-serverless-connection-exhaustion",
+    "frontend/nextjs-hydration-mismatch",
     "payments/stripe-webhook-signature-raw-body",
-    "tooling/shell-env-var-inline-script"
+    "ai-agents/claude-code-no-session-persistence"
   ],
   "total_nodes": 12,
   "total_uses_30d": 1,
